@@ -22,7 +22,7 @@ __Customer Begins Engagement (Assessment?)__
 3. Get landing page.
 
  _How is this determined?  By the customer?_
-1. Create 3 GP campaigns
+1. Create 3 Gophish (GP) campaigns
  * Campaign Naming convention? `{cust_id}_{start_date}`
  * *Each campaign gets one group, one template, one landing page.*
 1. Schedule 3 campaign completion tasks for 3 months from now
