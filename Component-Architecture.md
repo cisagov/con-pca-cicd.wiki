@@ -1,0 +1,1 @@
+![CPA architecture](https://github.com/cisagov/cpa/blob/develop/img/CPA%20Architecture.png)
