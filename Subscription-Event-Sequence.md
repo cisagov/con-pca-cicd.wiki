@@ -5,7 +5,7 @@ __Terminology__
 
 - Customer = Stakeholder
 - {term needed} = the 3-month term
-- {term needed} = the customer’s engagement (potentially non-ending), consisting of 3-month terms
+- {term needed} = the customer’s engagement (potentially non-ending), consisting of recurring 3-month terms
 
 
 __Customer Signs Up__
