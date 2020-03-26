@@ -17,9 +17,9 @@ __Customer Signs Up__
 __Customer Begins Engagement (Assessment?)__
 1. Create 3 groups from target pool, randomly assigned
  * *Group naming convention?  `{cust_id}_{start_date}_{seq}`*
-1. Get 3 templates, low, med, high
+2. Get 3 templates, low, med, high
  * *Do we randomly pick from a pool of templates that the stakeholder has approved/created?*
-1. Get landing page.
+3. Get landing page.
 
  _How is this determined?  By the customer?_
 1. Create 3 GP campaigns
