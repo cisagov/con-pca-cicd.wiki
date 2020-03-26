@@ -43,8 +43,8 @@ Fast forward to 3 months from engagement start….
 
 
 
-When will the scheduled reports typically run?  On engagement monthaversary?  
-Will the monthly report and the quarterly report both be run at months 3, 6 and 9?  
-Will the monthly and quarterly and annual reports be run at month 12?
+*When will the scheduled reports typically run?  On engagement monthaversary?  *
+*Will the monthly report and the quarterly report both be run at months 3, 6 and 9?  *
+*Will the monthly and quarterly and annual reports be run at month 12?*
 
 
