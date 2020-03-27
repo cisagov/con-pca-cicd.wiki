@@ -4,10 +4,10 @@ This will evolve as storyboarding takes shape.
 ## Terminology
 
 - Customer = Stakeholder
-- Assessment = the 3-month term in which 3 simultaneous Gophish campaigns are executed
 - Engagement = a series of recurring Assessments (3-month terms), possibly without an end date
-- Target = recipient email address
+- Assessment = the 3-month term in which 3 simultaneous Gophish Campaigns are executed
 - Campaign = we will use the Gophish definition
+- Target = recipient email address
 
 ## Customer Signs Up
 All of this data will be stored in the Mongo DB.
