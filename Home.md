@@ -4,4 +4,5 @@
 
 [Event Sequence for Campaign Subscriptions](Subscription-Event-Sequence)
 
+[Subscription Timeline](https://github.com/cisagov/cpa/wiki/Subscription-Timeline)
 
