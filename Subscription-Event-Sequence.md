@@ -14,21 +14,20 @@ __Customer Signs Up__
 1. Customer may design/submit their own custom templates.
 
 
-__Customer Begins Engagement (Assessment?)__
+__Customer Begins Engagement (and the first Assessment)__
 1. Create 3 groups from target pool, randomly assigned
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)...*Group naming convention?  `{cust_id}_{start_date}_{seq}`*
 2. Get 3 templates, low, med, high
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)...*Do we randomly pick from a pool of templates that the stakeholder has approved/created?*
 3. Get landing page.
-
- _How is this determined?  By the customer?_
-1. Create 3 Gophish (GP) campaigns
+ * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)...*How is this determined?  By the customer?*
+4. Create 3 Gophish (GP) campaigns
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)...*Campaign Naming convention? `{cust_id}_{start_date}`*
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)...*Each campaign gets one group, one template, one landing page.*
-1. Schedule 3 campaign completion tasks for 3 months from now
-1. Schedule report event for 1 month from now
-1. Schedule quarterly report for 3 months from now
-1. Schedule yearly report for 12 months from now
+5. Schedule 3 campaign completion tasks for 3 months from now
+6. Schedule report event for 1 month from now
+7. Schedule quarterly report for 3 months from now
+8. Schedule yearly report for 12 months from now
 
 
 Fast forward to 1 month from engagement start….
