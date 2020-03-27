@@ -27,7 +27,7 @@ All of this data will be stored in the Mongo DB.
 4. Create 3 Gophish (GP) campaigns, each with a duration of 3 months.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Campaign Naming convention?* `{cust_id}_{assessment_start_date}`
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Each campaign gets one group, one template, one landing page.*
-5. Schedule an Assessment completion task for 3 months from now.  It will complete the 3 Gophish campaigns.
+5. Schedule an Assessment completion task for 3 months from now.  It will complete the 3 Gophish campaigns and start a new Assessment.
 6. Schedule 2 report events for 1 and 2 months from now.
 7. Schedule quarterly report for 3 months from now.
 8. Schedule yearly report for 12 months from now.
