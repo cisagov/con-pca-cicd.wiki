@@ -18,9 +18,9 @@ All of this data will be stored in the Mongo DB.
 
 
 ## Customer Begins Subscription (and the first Cycle)
-1. Get a quantity of templates, evenly distributed LOW, MED, HIGH.  Evenly 
+1. Randomly pull a set of templates, evenly distributed among levels LOW, MED, HIGH.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Do we randomly pick from a pool of templates that the stakeholder has approved/created?*
-2. Divide the targets into 3 groups, randomly assigned.
+2. Randomly divide the targets into groups.  The number of groups will equal the number of templates that are being used during this Cycle.  The targets are randomly assigned to each group.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Group naming convention?*  `{cust_id}_{assessment_start_date}_{seq}`
 3. Get landing page.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *How is this determined?  Does the customer pick this, and can they pick multiples?*
