@@ -4,8 +4,8 @@ This will evolve as storyboarding takes shape.
 ## Terminology
 
 - Customer = Stakeholder
-- Engagement = a series of recurring Assessments (3-month terms), possibly without an end date
-- Assessment = the 3-month term in which 3 simultaneous Gophish Campaigns are executed
+- Subscription = a series of recurring Cycles (3-month terms), possibly without an end date
+- Cycle = the 3-month term in which 3 simultaneous Gophish Campaigns are executed
 - Campaign = we will use the Gophish definition
 - Target = recipient email address
 
@@ -17,11 +17,11 @@ All of this data will be stored in the Mongo DB.
  * Customer submits the list of targets.
 
 
-## Customer Begins Engagement (and the first Assessment)
-1. Divide the targets into 3 groups, randomly assigned.
- * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Group naming convention?*  `{cust_id}_{assessment_start_date}_{seq}`
-2. Get 3 templates: LOW, MED, HIGH
+## Customer Begins Subscription (and the first Cycle)
+1. Get a quantity of templates, evenly distributed LOW, MED, HIGH.  Evenly 
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Do we randomly pick from a pool of templates that the stakeholder has approved/created?*
+2. Divide the targets into 3 groups, randomly assigned.
+ * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Group naming convention?*  `{cust_id}_{assessment_start_date}_{seq}`
 3. Get landing page.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *How is this determined?  Does the customer pick this, and can they pick multiples?*
 4. Create 3 Gophish (GP) campaigns, each with a duration of 3 months.
