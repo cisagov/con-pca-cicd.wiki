@@ -14,6 +14,7 @@ All of this data will be stored in the Mongo DB.
  * Create Customer record. 
  * Customer may design/submit their own custom templates.
  * Customer submits the list of targets.
+ * Templates used for each target (to prevent reuse in future Cycles)
 
 
 ## Customer Begins Subscription (and the first Cycle)
@@ -21,8 +22,7 @@ All of this data will be stored in the Mongo DB.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Do we randomly pick from a pool of templates that the stakeholder has approved/created?*
 2. Randomly divide the targets into groups.  The number of groups will equal the number of templates that are being used during this Cycle.  The targets are randomly assigned to each group.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Group naming convention?*  `{cust_id}_{assessment_start_date}_{seq}`
-3. Get landing page.
- * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *How is this determined?  Does the customer pick this, and can they pick multiples?*
+3. Get landing pages. See [this page] for details on how landing pages are assigned to targets.
 4. Create a set of Gophish (GP) campaigns, each with a duration of 3 months.  One campaign for each template.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Campaign Naming convention?* `{cust_id}_{assessment_start_date}`
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Each campaign gets one group, one template, one landing page.*
