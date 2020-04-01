@@ -8,6 +8,7 @@ This will evolve as storyboarding takes shape.  The number of campaigns created 
 - Cycle = the 3-month term in which 9 simultaneous Gophish Campaigns are executed
 - Campaign = we will use the Gophish definition
 - Target = recipient email address
+- Template = the email content used to fool the target
 
 ## Customer Signs Up
 All of this data will be stored in the Mongo DB.
