@@ -1,11 +1,11 @@
 # Sequence Of Events
-This will evolve as storyboarding takes shape.
+This will evolve as storyboarding takes shape.  The number of campaigns created for each cycle is starting at 9.  This may change in the future as this becomes more familiar.
 
 ## Terminology
 
 - Customer = Stakeholder
 - Subscription = a series of recurring Cycles (3-month terms), possibly without an end date
-- Cycle = the 3-month term in which 3 simultaneous Gophish Campaigns are executed
+- Cycle = the 3-month term in which 9 simultaneous Gophish Campaigns are executed
 - Campaign = we will use the Gophish definition
 - Target = recipient email address
 
@@ -18,12 +18,12 @@ All of this data will be stored in the Mongo DB.
 
 
 ## Customer Begins Subscription (and the first Cycle)
-1. Randomly pull a set of templates, evenly distributed among levels LOW, MED, HIGH.
+1. Randomly pull a set of 9 templates, evenly distributed among levels LOW, MED, HIGH.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Do we randomly pick from a pool of templates that the stakeholder has approved/created?*
 2. Randomly divide the targets into groups.  The number of groups will equal the number of templates that are being used during this Cycle.  The targets are randomly assigned to each group.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Group naming convention?*  `{cust_id}_{assessment_start_date}_{seq}`
 3. Get landing pages. See [this page] for details on how landing pages are assigned to targets.
-4. Create a set of Gophish (GP) campaigns, each with a duration of 3 months.  One campaign for each template.
+4. Create a set of 9 Gophish (GP) campaigns, each with a duration of 3 months.  One campaign for each template.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Campaign Naming convention?* `{cust_id}_{assessment_start_date}`
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Each campaign gets one group, one template, one landing page.*
 5. Schedule a Cycle completion task for 3 months from now.  It will complete the 3 Gophish campaigns and start a new Cycle.
@@ -38,7 +38,7 @@ All of this data will be stored in the Mongo DB.
 
 
 ## Fast forward to 3 months from engagement start….
- * Scheduled task runs, completing the campaigns in the Cycle.  A new collection of templates is assembled (LOW, MED, HIGH).  The targets are randomly shuffled into groups as before.  GP campaigns are created and sent to Gophish and a new Cycle begins.
+ * Scheduled task runs, completing the campaigns in the Cycle.  A new collection of templates is assembled (LOW, MED, HIGH).  The targets are randomly shuffled into groups as before.  9 new GP campaigns are created and sent to Gophish and a new Cycle begins.
 
 
 ## Customer Adds or Removes Target Emails During Cycle
