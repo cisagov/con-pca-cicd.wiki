@@ -34,7 +34,7 @@ When a document gets large and needs to store multiple values of data within it,
 
 As in a SQL Database, we want to make use of indexing unique data when possible, this way when we run large queries on data, we can reduce time complexity of a table query to O(1) in MongoDB we need to define these as we build them.
 
-Keep queries in mind when creating structures
+## Keep queries in mind when creating structures
 
 As we build forwarded, we want to keep in mind the queries we will be running. Using these practices and looking at what queries need to be run, we can reduce tech debt and latency when running queries on large datasets in the future. 
 
@@ -54,11 +54,11 @@ What refers to what services have access to the data. Depending on the deploymen
 
 WHERE is where the data is located. For development and deployment, there should be at least 3 levels of deployment. 
 
-PRD: Production, is Live, user created data. There should be a protocol in place for updating, migrating, backing up and deploying this data. 
+> PRD: Production, is Live, user created data. There should be a protocol in place for updating, migrating, backing up and deploying this data. 
 
-STG/TST: Staging and Testing, this database should be a mirror of Prod, meaning this data is as close to production database as we can get. Here is where new releases and features are set up to run on before released to production. Typical format is when PROD is backup, it is then updated to Staging and testing. This way we can ensure QA/QC on new features and releases as needed. 
+> STG/TST: Staging and Testing, this database should be a mirror of Prod, meaning this data is as close to production database as we can get. Here is where new releases and features are set up to run on before released to production. Typical format is when PROD is backup, it is then updated to Staging and testing. This way we can ensure QA/QC on new features and releases as needed. 
 
-DEV/TMP: development/temporary environments are the wild west. Each developer should have a local database on their machine and can dump and reloads data as needed. They should have access to backups and staging to run up-to-date data on their platforms as needed. 
+> DEV/TMP: development/temporary environments are the wild west. Each developer should have a local database on their machine and can dump and reloads data as needed. They should have access to backups and staging to run up-to-date data on their platforms as needed. 
 
 
 
