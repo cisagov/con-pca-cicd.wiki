@@ -4,7 +4,7 @@ The following are best practices to follow when designing and creating NOSQL dat
  * Avoid large documents
  * Don’t store binary data in documents
  * Have shorter field names
- * Normalize data and Avoid complex structures
+ * Normalize data and avoid complex structures
  * Use indexing 
  * Keep queries in mind when creating structures
  * Data Integrity
@@ -42,15 +42,15 @@ As we build forwarded, we want to keep in mind the queries we will be running. U
 
 The practice of Data Integrity is foundation of Database design. There are 3 parts to this practice. WHO is accessing the data, WHAT can access it is the data and Where the data is located.
 
- * WHO
+#### WHO
 
 The first part is a practice of recording transactions within the data itself. This can be done with “created_by, updated_by, and timestamps” these are necessary fields to go into each document.
 
- * WHAT
+#### WHAT
 
 What refers to what services have access to the data. Depending on the deployment, there should be limits and roles put on who can access this data. Limiting the number of services and users who can connect directly to the database can help limit vulnerabilities.
 
- * WHERE
+#### WHERE
 
 WHERE is where the data is located. For development and deployment, there should be at least 3 levels of deployment. 
 
