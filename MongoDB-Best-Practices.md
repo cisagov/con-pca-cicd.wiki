@@ -1,3 +1,5 @@
+__Author: Peter__
+
 The following are best practices to follow when designing and creating NOSQL databases such as MongoDB. For future reading, see [References](#references) section. 
 
  * Try to keep data all in one Document
