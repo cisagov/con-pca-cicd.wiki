@@ -22,7 +22,7 @@ All of this data will be stored in the Mongo DB.
 
 
 ## Customer Begins Subscription (and the first Cycle)
-1. 9 templates are selected.  3 deception levels (LOW, MED, HIGH) x 3 templates for each level.  
+1. 9 templates are selected.  3 deception levels (LOW, MED, HIGH) x 3 templates for each level.  Templates will be tagged with relevant terms.  Use these terms to assign templates to the Organization based on relevancy of the Organization's tags.
 2. Randomly divide the targets into groups.  The number of groups will equal the number of templates that are being used during this Cycle.  The targets are randomly assigned to each group.  Keep a target-template history. 
  Check the target-template history to make sure that each target is not being reassigned a template that they have already seen.
  * ![question](https://github.com/cisagov/cpa/blob/develop/img/Q-400.png)... *Every group in Gophish needs a unique name.  Group naming convention?*  `{cust_id}_{assessment_start_date}_{seq}`
