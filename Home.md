@@ -4,7 +4,7 @@
 
 [Event Sequence for Campaign Subscriptions](Subscription-Event-Sequence)
 
-[Subscription Timeline](https://github.com/cisagov/cpa/wiki/Subscription-Timeline)
+[Subscription Timeline (graphic)](https://github.com/cisagov/cpa/wiki/Subscription-Timeline)
 
 ### Database
 [CPA Database Schema](https://github.com/cisagov/cpa/blob/develop/img/MongoDB%20PCA%20Diagram.pdf)
