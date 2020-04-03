@@ -8,3 +8,5 @@
 
 ### Database
 [CPA Database Schema](https://github.com/cisagov/cpa/wiki/MongoDB-Best-Practices)
+
+[MongoDB Best Practices](https://github.com/cisagov/cpa/wiki/MongoDB-Best-Practices)
