@@ -1,6 +1,6 @@
 ###  Application Structure
 
-[Architecture](Component-Architecture)
+[Component Architecture](Component-Architecture)
 
 
 ### Database
